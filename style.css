@@ -160,7 +160,7 @@ color: rgb(200, 100, 126);
     color:#030216
     
 }
-.contebt-section p {
+.content-section p {
     text-align: center;
     margin-bottom: 20px;
     text-decoration: rgb(68, 8, 197);
@@ -172,7 +172,7 @@ color: rgb(200, 100, 126);
             margin: 25px auto;
             border-radius: 14px;
         }
-         #join {
+        #join {
             color: white;
             text-align: center;
             background: linear-gradient(
